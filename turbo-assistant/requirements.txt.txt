@@ -1,0 +1,7 @@
+speechrecognition==3.10.0
+pyttsx3==2.90
+wikipedia==1.4.0
+pycaw==2023.9.10
+comtypes==1.1.14
+requests==2.31.0
+beautifulsoup4==4.12.2
